@@ -54,11 +54,11 @@
       ],
       "preview": "pets/omnitrix/preview.png",
       "preview_sha256": "080eeacbd8c58f3e86ab9463803c8bf2e3ba5cb292c5ac11b29a893699fb166a",
-      "preview_commit": "8fa6f2d10979622a493abcae80ebdcbd88f0a8ae",
+      "preview_commit": "9a83d1f948dbe00501a2b76f8be19d7cd0329256",
       "zip": "dist/omnitrix.zip",
       "size": 5552363,
       "sha256": "9f85189d6c9a0308c58eee76f8ee3061b9b4241c885c1e15a6a1ce92f6d03459",
-      "commit": "8fa6f2d10979622a493abcae80ebdcbd88f0a8ae",
+      "commit": "9a83d1f948dbe00501a2b76f8be19d7cd0329256",
       "updated": "2026-12-27T17:18:05+05:30"
     }
   ]
