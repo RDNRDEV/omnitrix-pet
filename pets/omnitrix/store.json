@@ -1,0 +1,25 @@
+{
+  "id": "omnitrix",
+  "name": "Omnitrix",
+  "version": "1.0.1",
+  "description": "The original 2005 Ben 10 Omnitrix as a smooth picture pet. Official classic watch artwork, official hourglass logo and all 10 classic aliens: tap to transform, with name bubbles, sparkles and a Hero Time! montage.",
+  "authors": [
+    {
+      "name": "RDNRDEV",
+      "github": "RDNRDEV"
+    }
+  ],
+  "license": "Fan use only — Ben 10 © Cartoon Network",
+  "tags": [
+    "ben10",
+    "omnitrix",
+    "cartoon",
+    "watch",
+    "aliens",
+    "transformation",
+    "nostalgia",
+    "fan-art"
+  ],
+  "emoji": "⌚",
+  "source": "https://github.com/RDNRDEV/omnitrix-pet"
+}

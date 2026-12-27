@@ -1,0 +1,65 @@
+{
+  "format": "antigem-pet-index",
+  "format_version": 1,
+  "repository": "RDNRDEV/omnitrix-pet",
+  "name": "Omnitrix Pet",
+  "description": "Unofficial fan-made Ben 10 Omnitrix pet using official classic artwork.",
+  "pets": [
+    {
+      "id": "omnitrix",
+      "name": "Omnitrix",
+      "version": "1.0.1",
+      "description": "The original 2005 Ben 10 Omnitrix as a smooth picture pet. Official classic watch artwork, official hourglass logo and all 10 classic aliens: tap to transform, with name bubbles, sparkles and a Hero Time! montage.",
+      "authors": [
+        {
+          "name": "RDNRDEV",
+          "github": "RDNRDEV"
+        }
+      ],
+      "license": "Fan use only — Ben 10 © Cartoon Network",
+      "tags": [
+        "ben10",
+        "omnitrix",
+        "cartoon",
+        "watch",
+        "aliens",
+        "transformation",
+        "nostalgia",
+        "fan-art"
+      ],
+      "emoji": "⌚",
+      "source": "https://github.com/RDNRDEV/omnitrix-pet/tree/main/pets/omnitrix",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 36,
+      "frames": 185,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/omnitrix/preview.png",
+      "preview_sha256": "080eeacbd8c58f3e86ab9463803c8bf2e3ba5cb292c5ac11b29a893699fb166a",
+      "preview_commit": "8fa6f2d10979622a493abcae80ebdcbd88f0a8ae",
+      "zip": "dist/omnitrix.zip",
+      "size": 5552363,
+      "sha256": "9f85189d6c9a0308c58eee76f8ee3061b9b4241c885c1e15a6a1ce92f6d03459",
+      "commit": "8fa6f2d10979622a493abcae80ebdcbd88f0a8ae",
+      "updated": "2026-12-27T17:18:05+05:30"
+    }
+  ]
+}
